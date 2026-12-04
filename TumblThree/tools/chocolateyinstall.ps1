@@ -2,9 +2,9 @@
 $VerbosePreference = 'SilentlyContinue'
 
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$version = "2.23.2"
+$version = "2.23.3"
 $url = "https://github.com/TumblThreeApp/TumblThree/releases/download/v${version}/TumblThree-v${version}-x64-Application.zip"
-$checksum = "37466A11AD8281E8B1BF7C694287C8BE89EB288EA52A62550CB4C37D4AB35744"
+$checksum = "A573CE4BBA159E63F5E80100F77145EAED94E3F60478BEEDFC40956DD7154C02"
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
