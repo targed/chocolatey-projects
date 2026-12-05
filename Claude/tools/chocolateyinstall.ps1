@@ -12,21 +12,21 @@ $pp = Get-PackageParameters
 $isArm64 = $env:PROCESSOR_IDENTIFIER -like 'ARMv*'
 
 # MSIX build of the same release as the .exe below: machine-wide, includes the Cowork service
-$msixSource = 'https://downloads.claude.ai/releases/win32/x64/18.19841.1/Claude-8de9990d09702d40816f7eba4cbf8cdb52d52f5b.msix'
-$msixSha256 = '48ad303e15ad2ac497a980b10752e457b4907fd79a607c4f2ee53da805941983'
-$msixSourceArm64 = 'https://downloads.claude.ai/releases/win32/arm64/18.19841.1/Claude-8de9990d09702d40816f7eba4cbf8cdb52d52f5b.msix'
-$msixSha256Arm64 = '9304a7e29cc98c20a5d5afe2e87ee27b7a856a5f1ebce11cd01a2f35452b6c5c'
+$msixSource = 'https://downloads.claude.ai/releases/win32/x64/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.msix'
+$msixSha256 = 'ba462ca52f1640a028cece1ee4fe4dc6f2dbcd8c9ca364a6aa421e77abb19766'
+$msixSourceArm64 = 'https://downloads.claude.ai/releases/win32/arm64/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.msix'
+$msixSha256Arm64 = '1c82aaa02cd933748b019aba6062c4df3e18d7f2cf16458fcb8940c059fb665a'
 
 # Squirrel installer, used with /Legacy
-$exeSourceArm64 = 'https://downloads.claude.ai/releases/win32/arm64/18.19841.1/Claude-8de9990d09702d40816f7eba4cbf8cdb52d52f5b.exe'
-$exeSha256Arm64 = '39d23e5ed8e03e8167d0a1afe5686ed3689c0123e07ae00c40f9877a29c46b84'
+$exeSourceArm64 = 'https://downloads.claude.ai/releases/win32/arm64/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.exe'
+$exeSha256Arm64 = '1c1eea49c7a042d8ee9c40d1c2ef42ffda7b274b50ed4ad6e72c8638fb4d6545'
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $toolsDir
   fileType       = 'EXE'
-  url            = 'https://downloads.claude.ai/releases/win32/x64/18.19841.1/Claude-8de9990d09702d40816f7eba4cbf8cdb52d52f5b.exe'
+  url            = 'https://downloads.claude.ai/releases/win32/x64/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.exe'
   softwareName   = 'Claude*'
-  checksum       = '6D49474F17C8B6CE3EA6583EC70C5F2DFA0A4B0EAEB40D2120EECEAD92510EE6'
+  checksum       = 'A7571A29B19DC361D6C723F386ADBAE3368A107E409E29D1D0634E50078CC51C'
   checksumType   = 'sha256'
 
   # The installer is Squirrel (Setup.exe), which ignores the NSIS/Inno switches; --silent hides its install window
