@@ -11,10 +11,10 @@ $pp = Get-PackageParameters
 # We don't pass all four to Install-ChocolateyPackage directly because they are both x64, 
 # and it would prioritize url64bit incorrectly if the user wants the User installer.
 $updaterDummyVariables = @{
-  url        = 'https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/user-setup/CursorUserSetup-x64-3.33.23.exe'
-  checksum   = 'E1C8302265358B7858435C371B3BD4FD221102E387A8EB139992FFB95E9315FE'
-  url64bit   = 'https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/system-setup/CursorSetup-x64-3.33.23.exe'
-  checksum64 = '54A6C18C28776D4A48D104C2376EF2038BA7D8AA6D2C2F114B7DC792F5DE6DAD'
+  url        = 'https://downloads.cursor.com/production/da7d658efea8dca5259143d66fbb2bbf4d289fc2/win32/x64/user-setup/GrokBuildUserSetup-x64-3.33.34.exe'
+  checksum   = '06BD29E76C3F409E8DB882B162C605270B9228DC520574E60FF75D2BF827C63D'
+  url64bit   = 'https://downloads.cursor.com/production/da7d658efea8dca5259143d66fbb2bbf4d289fc2/win32/x64/system-setup/GrokBuildSetup-x64-3.33.34.exe'
+  checksum64 = '6BEB3976F6E20C29D11AF5D8EED514EDDF4A3D5ACF940993D3D580D570464628'
 }
 
 if ($pp.System) {
